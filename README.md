@@ -117,6 +117,7 @@
 - [Bongobs Cat Plugin](https://github.com/a1928370421/Bongobs-Cat-Plugin) - Bongo Cat animation overlay synchronized with keyboard/mouse input.
 - [CrossChat](https://github.com/RandyNorthrup/crosschat-obs) - Multi-platform stream chat window with replies, moderation and browser sources.
 - [Meme Box](https://github.com/negue/meme-box) - Manage and trigger media clips via browser source interface.
+- [Nexus Control Center](https://github.com/monsonfab/nexus-control-center) - Simulated sci-fi control-center dashboard in one HTML file for browser sources.
 
 ### Accessibility & Monitoring
 
