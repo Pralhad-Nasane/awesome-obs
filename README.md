@@ -63,6 +63,7 @@
 
 ### AI & Machine Learning
 
+- [AI Assistant for OBS Studio](https://github.com/AllegroMoltoV/ai-assistant-for-obs) - Dock chat that diagnoses stream problems from OBS state and logs via OpenAI.
 - [Background Removal](https://github.com/royshil/obs-backgroundremoval) - AI-powered virtual green screen using neural network segmentation to remove backgrounds without physical green screen.
 - [CleanStream](https://github.com/royshil/obs-cleanstream) - AI-powered profanity filter that removes unwanted words from live audio streams.
 - [Face Tracker](https://github.com/norihiro/obs-face-tracker) - AI-powered face tracking that auto-crops and centers speaker using face detection for dynamic camera focus.
