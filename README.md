@@ -145,6 +145,7 @@
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
+- [WhisperWeb SRT Generator](https://whisperweb.art/tools/srt-generator) - Free browser-based speech-to-text SRT subtitle generator for transcribing and captioning recorded OBS streams and VODs.
 
 ## Themes & Distributions
 
