@@ -73,6 +73,7 @@
 
 - [Audio Monitor](https://github.com/exeldro/obs-audio-monitor) - Audio monitoring filter for routing audio to specific output devices.
 - [GStreamer](https://github.com/fzwoch/obs-gstreamer) - Integration for custom audio and video processing pipelines.
+- [Loudness Balance Monitor](https://github.com/AllegroMoltoV/loudness-balance-monitor) - Dock that rates voice-to-BGM loudness balance and clipping risk in three colors.
 - [OBS-ASIO](https://github.com/Andersama/obs-asio) - Native ASIO driver support for OBS providing low-latency audio for musicians.
 - [Tuna](https://github.com/univrsal/tuna) - Real-time "Now Playing" music info from media players including Spotify, VLC, MPD, and more.
 - [Waveform](https://github.com/phandasm/waveform) - Real-time audio spectrum analyzer and waveform visualizer.
