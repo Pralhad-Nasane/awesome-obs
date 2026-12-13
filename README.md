@@ -33,6 +33,7 @@
 - [Directory Watch Media](https://github.com/exeldro/obs-dir-watch-media) - Auto-update media source based on folder contents.
 - [Downstream Keyer](https://github.com/exeldro/obs-downstream-keyer) - Add persistent overlays across all scenes for consistent branding.
 - [Multiple RTMP Outputs](https://github.com/sorayuki/obs-multi-rtmp) - Stream to multiple platforms simultaneously.
+- [PPTBridge SK](https://github.com/srdjankotarlic/pptbridge-sk-obs) - Adds separate slide and presenter sources for PowerPoint and PDF decks.
 - [SE.Live (StreamElements)](https://github.com/StreamElements/obs-streamelements-core) - Integrates Twitch, YouTube, and Facebook chat, alerts, and activity feeds.
 - [Source Dock](https://github.com/exeldro/obs-source-dock) - Pop any source out into a movable dock.
 - [VDO.Ninja](https://github.com/steveseguin/vdo.ninja) - Bring remote video feeds into OBS over WebRTC with low latency.
@@ -144,6 +145,7 @@
 
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
+- [ProTimer](https://github.com/srdjankotarlic/protimer) - Sends a speaker countdown to an OBS browser source and a stage monitor.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
 
 ## Themes & Distributions
