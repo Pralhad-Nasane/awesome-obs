@@ -68,6 +68,7 @@
 - [Face Tracker](https://github.com/norihiro/obs-face-tracker) - AI-powered face tracking that auto-crops and centers speaker using face detection for dynamic camera focus.
 - [LocalVocal](https://github.com/royshil/obs-localvocal) - Fully offline Whisper-based subtitles and translation with no cloud required, supporting multiple languages.
 - [OBS Captions Plugin](https://github.com/ratwithacompiler/OBS-captions-plugin) - Closed captioning using Google Speech Recognition API.
+- [VocalStack for OBS](https://vocalstack.com/obs-studio-transcription-plugin/) - Cloud live captions, YouTube and Twitch CC, and translated subtitles.
 
 ### Audio
 
