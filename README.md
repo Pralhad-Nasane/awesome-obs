@@ -144,6 +144,7 @@
 
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
+- [Segra](https://github.com/Segergren/Segra) - Open-source game recorder built on OBS. Replay buffer, hotkey clipping, clip editor and auto highlights for CS2, Valorant, Overwatch, League and more.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
 
 ## Themes & Distributions
