@@ -143,6 +143,7 @@
 ### Utilities
 
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
+- [StreamKit](https://github.com/saftman/streamkit) - Open-source, local-first IRL/OBS toolkit (MIT): RTMP/SRT ingest parsing, MediaMTX relay config generation, bitrate presets, BRB scene collections, and a stream-drop watchdog.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
 
