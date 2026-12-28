@@ -145,6 +145,7 @@
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
+- [YapCam Floating Teleprompter & OBS Dock](https://github.com/founden-bot/yapcam-floating-teleprompter) - Voice-following Custom Browser Dock teleprompter and Manifest V3 floating overlay for OBS Studio (MIT).
 
 ## Themes & Distributions
 
