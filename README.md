@@ -33,6 +33,7 @@
 - [Directory Watch Media](https://github.com/exeldro/obs-dir-watch-media) - Auto-update media source based on folder contents.
 - [Downstream Keyer](https://github.com/exeldro/obs-downstream-keyer) - Add persistent overlays across all scenes for consistent branding.
 - [Multiple RTMP Outputs](https://github.com/sorayuki/obs-multi-rtmp) - Stream to multiple platforms simultaneously.
+- [MuteAd](https://github.com/Bitgaram-vtuber/obs-mutead-browser) - Lightweight Windows OBS browser source powered by Edge WebView2 and adblock-rust with built-in ad blocking, Korean IME interaction, and isolated audio mode.
 - [SE.Live (StreamElements)](https://github.com/StreamElements/obs-streamelements-core) - Integrates Twitch, YouTube, and Facebook chat, alerts, and activity feeds.
 - [Source Dock](https://github.com/exeldro/obs-source-dock) - Pop any source out into a movable dock.
 - [VDO.Ninja](https://github.com/steveseguin/vdo.ninja) - Bring remote video feeds into OBS over WebRTC with low latency.
