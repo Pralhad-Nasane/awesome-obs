@@ -105,12 +105,16 @@
 
 - [Advanced Timer](https://github.com/cg2121/obs-advanced-timer) - Timer script with multiple modes and custom formatting.
 - [Auto Execute Commands](https://github.com/rse/obs-scripts) - Execute commands on OBS startup/shutdown, part of rse/obs-scripts collection.
+- [Lenscorrector Professional](https://github.com/The-Geek-Freaks/Lenscorrector-Professional) - Lens distortion correction filter with alignment grids and camera profiles.
 - [Libre Macros](https://github.com/upgradeQ/OBS-Libre-Macros) - Macro engine for scene and source automation.
+- [Lumetric Corrector](https://github.com/The-Geek-Freaks/lumetric_corrector) - Color correction and grading filter with presets and 3D LUT support.
 - [OBS Bounce](https://github.com/insin/obs-bounce) - Animate sources with DVD-logo style bouncing or physics movement.
+- [Vignetter](https://github.com/The-Geek-Freaks/Vignetter) - Vignette filter with four shapes, color blend modes, and presets.
 - [Zoom to Mouse](https://github.com/BlankSourceCode/obs-zoom-to-mouse) - Automatically zooms display capture to follow mouse cursor with smooth interpolation for tutorials.
 
 ### Python Scripts
 
+- [Auto-Fullscreener](https://github.com/The-Geek-Freaks/Auto-Fullscreener) - Opens fullscreen projectors on a chosen display at startup or by hotkey.
 - [Countdown Timer with Sound](https://github.com/KernFerm/countdown-timer-obs) - GUI countdown timer with Pygame/Tkinter interface that imports .mp3/.wav sounds and plays them at specific times.
 - [Date Time](https://github.com/deadbraindev/obs-date-time) - Real-time date and time display that updates text sources with current timestamp.
 - [Now Playing (Linux)](https://github.com/shock59/now-playing) - Displays Spotify/media player song title, artist, and album artwork for Linux using browser source (requires PyGObject, PyYAML, Tornado, websockets, playerctl).
